@@ -1,0 +1,62 @@
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub User Explorer</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex items-center justify-center">
+
+  <!-- Container -->
+  <div class="w-full max-w-5xl px-6">
+
+    <!-- Header -->
+    <header class="text-center mb-12">
+      <h1 class="text-4xl font-bold tracking-tight">GitHub User Explorer</h1>
+      <p class="text-slate-400 mt-3">Search any GitHub username and view profile insights</p>
+    </header>
+
+    <!-- Search Card -->
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+      <form class="flex flex-col sm:flex-row gap-4">
+        <input
+          type="text"
+          placeholder="Enter GitHub username"
+          class="usernameinp flex-1 rounded-xl bg-slate-950 border border-slate-800 px-5 py-3 text-slate-200 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+        <button
+          type="button"
+          class="search rounded-xl bg-indigo-600 px-8 py-3 font-medium text-white hover:bg-indigo-500 transition"
+        >
+          Search
+        </button>
+      </form>
+    </div>
+
+    <!-- Result Card -->
+    <section class="mt-10 bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-xl">
+      <div class="flex flex-col md:flex-row gap-8 items-center md:items-start">
+
+       
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-slate-500 text-sm mt-14">
+      © 2025 Make it Happen 
+    </footer>
+
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
